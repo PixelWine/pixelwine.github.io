@@ -68,7 +68,8 @@ a.card:hover { transform: translateY(-2px); border-color: var(--brand); }
 .chip { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--chip); color: var(--brand); }
 .path { font-size: 12px; color: var(--muted); }
 footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
-/* 新增项目：复制一张卡片的 <a class="card">...</a> 整块，改掉名字、描述和链接即可。 */
+footer a { color: var(--brand); text-decoration: none; }
+/* 本页由 site-config.json + build_index.py 自动生成，请勿直接编辑生成的 HTML。 */
 </style>
 </head>
 <body>
@@ -98,55 +99,82 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
   <a class="card" href="/cbio-review/">
     <div class="name">细胞生物学导论 · 互动复习</div>
     <div class="desc">1,025 道客观题、157 个名词闪卡、问答题专项；手机可直接打开，可离线刷题。</div>
-    <div class="meta"><span class="chip">网页</span><span class="path">/cbio-review/</span></div>
+    <div class="meta">
+      <span class="chip">网页</span>
+      <span class="path">/cbio-review/</span>
+    </div>
   </a>
 
   <a class="card" href="/cs10002-review/">
     <div class="name">CS10002 Python · 互动复习</div>
     <div class="desc">675 道题、140 张闪卡、70 条易错提醒，覆盖 14 讲；错题本 + 进度导出，可离线刷题。</div>
-    <div class="meta"><span class="chip">网页</span><span class="path">/cs10002-review/</span></div>
+    <div class="meta">
+      <span class="chip">网页</span>
+      <span class="path">/cs10002-review/</span>
+    </div>
   </a>
 
   <a class="card" href="/aib-review/">
     <div class="name">AIB310003 深度学习基础 · 互动复习</div>
     <div class="desc">9 个专题、236 道题、38 张闪卡，含公式速查与指标实验室；手机可打开，可离线刷题。</div>
-    <div class="meta"><span class="chip">网页</span><span class="path">/aib-review/</span></div>
+    <div class="meta">
+      <span class="chip">网页</span>
+      <span class="path">/aib-review/</span>
+    </div>
   </a>
 
   <a class="card" href="https://github.com/PixelWine/Fudan_iCourse_Subscriber">
     <div class="name">Fudan iCourse Subscriber</div>
     <div class="desc">定时抓取课程录屏，语音转写后调用大模型做摘要，推到邮箱。</div>
-    <div class="meta"><span class="chip">Python</span><span class="path">GitHub 仓库</span></div>
+    <div class="meta">
+      <span class="chip">Python</span>
+      <span class="path">GitHub 仓库</span>
+    </div>
   </a>
 
   <a class="card" href="https://github.com/PixelWine/FduNav-Desktop">
     <div class="name">FduNav Desktop</div>
     <div class="desc">复旦大学 AI 校园助手（维护 fork）。</div>
-    <div class="meta"><span class="chip">TypeScript</span><span class="path">GitHub 仓库</span></div>
+    <div class="meta">
+      <span class="chip">TypeScript</span>
+      <span class="path">GitHub 仓库</span>
+    </div>
   </a>
 
   <a class="card" href="https://github.com/PixelWine/PANScript">
     <div class="name">PANScript</div>
     <div class="desc">Cloudreve 管理脚本。</div>
-    <div class="meta"><span class="chip">Shell</span><span class="path">GitHub 仓库</span></div>
+    <div class="meta">
+      <span class="chip">Shell</span>
+      <span class="path">GitHub 仓库</span>
+    </div>
   </a>
 
   <a class="card" href="https://github.com/PixelWine/buyMeACoffee">
     <div class="name">buyMeACoffee</div>
     <div class="desc">打赏页。</div>
-    <div class="meta"><span class="chip">HTML</span><span class="path">GitHub 仓库</span></div>
+    <div class="meta">
+      <span class="chip">HTML</span>
+      <span class="path">GitHub 仓库</span>
+    </div>
   </a>
 
   <a class="card" href="https://github.com/PixelWine/pixel-package-manager">
     <div class="name">Pixel Package Manager</div>
     <div class="desc">跨平台包管理器。</div>
-    <div class="meta"><span class="chip">工具</span><span class="path">GitHub 仓库</span></div>
+    <div class="meta">
+      <span class="chip">工具</span>
+      <span class="path">GitHub 仓库</span>
+    </div>
   </a>
 
   <a class="card" href="https://github.com/PixelWine/toscaptcha">
     <div class="name">ToS CAPTCHA</div>
     <div class="desc">以「同意服务条款」为验证方式的 CAPTCHA。</div>
-    <div class="meta"><span class="chip">网页</span><span class="path">GitHub 仓库</span></div>
+    <div class="meta">
+      <span class="chip">网页</span>
+      <span class="path">GitHub 仓库</span>
+    </div>
   </a>
 
 </div>
@@ -157,43 +185,57 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
   <a class="card" href="https://github.com/PixelWine/2ndVerify">
     <div class="name">2ndVerify</div>
     <div class="desc">C++ 验证工具。</div>
-    <div class="meta"><span class="chip">C++</span></div>
+    <div class="meta">
+      <span class="chip">C++</span>
+    </div>
   </a>
 
   <a class="card" href="https://github.com/PixelWine/introduction-to-fpt">
     <div class="name">Introduction to FPT</div>
     <div class="desc">Free.PixelWine.Top 介绍页。</div>
-    <div class="meta"><span class="chip">HTML</span></div>
+    <div class="meta">
+      <span class="chip">HTML</span>
+    </div>
   </a>
 
   <a class="card" href="https://github.com/PixelWine/recent-developments">
     <div class="name">Recent Developments</div>
     <div class="desc">PixelWineTeam 的进展记录。</div>
-    <div class="meta"><span class="chip">记录</span></div>
+    <div class="meta">
+      <span class="chip">记录</span>
+    </div>
   </a>
 
   <a class="card" href="https://github.com/PixelWine/ppmindex">
     <div class="name">PPM Index</div>
     <div class="desc">Pixel Package Manager 的索引。</div>
-    <div class="meta"><span class="chip">索引</span></div>
+    <div class="meta">
+      <span class="chip">索引</span>
+    </div>
   </a>
 
   <a class="card" href="https://github.com/PixelWine/OICodium">
     <div class="name">OICodium</div>
     <div class="desc">VS Code 配置与插件集（fork）。</div>
-    <div class="meta"><span class="chip">TypeScript</span></div>
+    <div class="meta">
+      <span class="chip">TypeScript</span>
+    </div>
   </a>
 
   <a class="card" href="https://github.com/PixelWine/OnlineJudgeDeploy">
     <div class="name">OnlineJudgeDeploy</div>
     <div class="desc">Online Judge 部署脚本（fork）。</div>
-    <div class="meta"><span class="chip">部署</span></div>
+    <div class="meta">
+      <span class="chip">部署</span>
+    </div>
   </a>
 
   <a class="card" href="https://github.com/PixelWine/uestc-course">
     <div class="name">UESTC Course</div>
     <div class="desc">电子科技大学课程资料共享平台（fork）。</div>
-    <div class="meta"><span class="chip">资料</span></div>
+    <div class="meta">
+      <span class="chip">资料</span>
+    </div>
   </a>
 
 </div>
